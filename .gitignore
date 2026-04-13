@@ -1,0 +1,74 @@
+### --- PYTHON СТАНДАРТ --- ###
+# Байтокод и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальные окружения (самое важное)
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Дистрибутивы и пакеты
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Логи и тесты
+*.log
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+### --- VISUAL STUDIO (IDE) --- ###
+# Пользовательские настройки и кэш IDE
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Результаты сборки MSBuild
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+bld/
+[Bb]in/
+[Oo]bj/
+
+### --- VS CODE --- ###
+.vscode/
+# Если хотите оставить общие настройки проекта (launch.json), 
+# но скрыть свои, расскомментируйте строку ниже:
+# !.vscode/launch.json
+
+### --- СИСТЕМНЫЕ ФАЙЛЫ --- ###
+.DS_Store
+Thumbs.db
+
+### --- ПЕРЕМЕННЫЕ ОКРУЖЕНИЯ (СЕКРЕТЫ) --- ###
+.env
+.flaskenv

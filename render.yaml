@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: your-bot-name
+    runtime: python
+    buildCommand: |
+      apt-get update
+      # Устанавливаем саму программу Tesseract и русский язык
+      apt-get install -y tesseract-ocr tesseract-ocr-rus
+      pip install -r requirements.txt
+    startCommand: python bot.py
